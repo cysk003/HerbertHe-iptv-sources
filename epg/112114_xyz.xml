@@ -56709,6 +56709,9 @@
 	<programme channel="newtv超级综艺" start="20261230124400 +0800" stop="20261230133400 +0800">
 		<title lang="zh">远山之约</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261230133400 +0800" stop="20261230145100 +0800">
+		<title lang="zh">越战越勇</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56834,6 +56837,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261230123200 +0800" stop="20261230131800 +0800">
 		<title lang="zh">13_爱情有烟火</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261230131800 +0800" stop="20261230140300 +0800">
+		<title lang="zh">12_亲爱的，你在哪里</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>

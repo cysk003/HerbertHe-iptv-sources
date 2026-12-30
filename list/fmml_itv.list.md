@@ -1,4 +1,4 @@
-# List for **fanmingming/live itv**(Rollback)
+# List for **fanmingming/live itv**
 
 > M3U: [fmml_itv.m3u](/fmml_itv.m3u), TXT: [fmml_itv.txt](/txt/fmml_itv.txt)
 
@@ -194,4 +194,4 @@
 | 188 | iHOT爱幼教 | 咪咕 | <http://gslbserv.itv.cmvideo.cn/6000000006000180630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000180630&livemode=1&stbId=3> |
 | 189 | iHOT爱院线 | 咪咕 | <http://gslbserv.itv.cmvideo.cn/6000000006000030630/1.m3u8?channel-id=wasusyt&Contentid=6000000006000030630&livemode=1&stbId=3> |
 
-Updated at **Wed Dec 30 2026 05:34:38 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 05:51:52 GMT+0000 (Coordinated Universal Time)**

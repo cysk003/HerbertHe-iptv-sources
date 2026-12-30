@@ -1,4 +1,4 @@
-# List for **iptv.org stream China**(Rollback)
+# List for **iptv.org stream China**
 
 > M3U: [o_s_cn.m3u](/o_s_cn.m3u), TXT: [o_s_cn.txt](/txt/o_s_cn.txt)
 
@@ -363,4 +363,4 @@
 | 357 | Harbin Lifestyle Channel | livenew.bingchengxinwen.cn | <http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8> |
 | 358 | Beijing Satellite TV HD (2160p) | IPv4 直链 | <http://114.239.70.69:5180/TVOD/play/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%864KHDR> |
 
-Updated at **Wed Dec 30 2026 05:34:38 GMT+0000 (Coordinated Universal Time)**
+Updated at **Wed Dec 30 2026 05:51:53 GMT+0000 (Coordinated Universal Time)**
